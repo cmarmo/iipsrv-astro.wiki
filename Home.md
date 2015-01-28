@@ -1,4 +1,4 @@
 Welcome to the iipsrv-astro wiki!
 
 
-[Debian package files|debian]
+[[Debian package files|debian]]
